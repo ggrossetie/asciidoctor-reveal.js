@@ -1,0 +1,13 @@
+name: Docs
+on:
+  pull_request:
+    paths:
+    - docs/**
+permissions:
+  contents: read
+jobs:
+  preview-build:
+    uses: ggrossetie/docs.asciidoctor.org/.github/workflows/preview-build.yml@preview-content-source-test
+    with:
+      site-repository: ggrossetie/docs.asciidoctor.org
+      site-ref: preview-content-source-test
